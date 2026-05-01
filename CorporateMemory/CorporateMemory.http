@@ -1,0 +1,6 @@
+@CorporateMemory_HostAddress = http://localhost:5287
+
+GET {{CorporateMemory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

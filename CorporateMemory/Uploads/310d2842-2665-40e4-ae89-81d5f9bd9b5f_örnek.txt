@@ -1,0 +1,95 @@
+ÖRNEK A.Ş. KURUMSAL DAVRANIŞ, ETİK VE BİLGİ GÜVENLİĞİ POLİTİKASI
+1. Amaç ve Kapsam
+Bu politikanın amacı, Örnek A.Ş. ("Şirket") çatısı altında görev yapan tüm çalışanların, yöneticilerin, sözleşmeli personelin ve şirket adına hareket eden üçüncü tarafların uyması gereken temel davranış kurallarını, etik ilkeleri ve bilgi güvenliği standartlarını belirlemektir. Bu kurallar, şirketimizin itibarını korumak, yasal mevzuatlara uyum sağlamak ve adil, güvenli, şeffaf bir çalışma ortamı yaratmak amacıyla oluşturulmuştur. Politika, şirketin tüm fiziki lokasyonlarında, uzaktan çalışma ortamlarında ve dijital ağlarında geçerlidir.
+
+2. Temel Değerler ve Etik Kurallar
+Dürüstlük ve Şeffaflık
+
+Şirket faaliyetlerinde doğruluk, şeffaflık ve yüksek ahlaki standartlar esastır.
+
+Çalışanlar, iş süreçlerini yürütürken Şirket'e, iş ortaklarına, müşterilere ve çalışma arkadaşlarına karşı dürüstlük ilkesinden taviz veremezler.
+
+Finansal kayıtlar, operasyonel raporlar ve tüm resmi belgeler eksiksiz, doğru ve zamanında tutulmalıdır.
+
+Ayrımcılık ve Tacizin Önlenmesi
+
+Şirket, dil, din, ırk, cinsiyet, cinsel yönelim, siyasi düşünce, felsefi inanç, yaş veya fiziksel engel gibi konularda hiçbir ayrımcılığa tolerans göstermez.
+
+Tüm çalışanlara eşit fırsatlar sunulur. İşe alım, terfi ve ücretlendirme süreçleri tamamen liyakat esasına dayanır.
+
+İş yerinde psikolojik taciz (mobbing), cinsel taciz veya herhangi bir zorbalık eylemi kesinlikle yasaktır ve tespiti halinde derhal iş akdinin feshine gidilir.
+
+Çıkar Çatışmaları
+
+Çalışanlar, kendi kişisel menfaatleri ile Şirket menfaatlerinin çatışabileceği durumlardan kaçınmakla yükümlüdür.
+
+Şirket pozisyonu kullanılarak kişisel kazanç sağlanması, aile bireylerine veya yakın arkadaşlara haksız avantaj sunulması yasaktır.
+
+Müşterilerden, tedarikçilerden veya iş ortaklarından nakit para, hediye çeki veya değeri Şirket tarafından belirlenen limitleri aşan hediyeler kabul edilemez.
+
+3. Bilgi Güvenliği ve Gizlilik
+Gizli Bilginin Tanımı ve Korunması
+
+Şirketin finansal verileri, müşteri listeleri, pazarlama stratejileri, AR-GE çalışmaları, çalışan özlük bilgileri ve ticari sır niteliğindeki tüm veriler "Gizli Bilgi" statüsündedir.
+
+Gizli bilgiler, yalnızca işin gerektirdiği durumlarda ve yetkilendirilmiş kişilerle, "bilmesi gereken prensibi" (need-to-know basis) doğrultusunda paylaşılabilir.
+
+İş akdi sona eren personelin gizlilik yükümlülüğü, sözleşme bitiminden sonra da devam eder.
+
+Şirket Varlıklarının Kullanımı
+
+Şirket tarafından sağlanan bilgisayar, telefon, tablet, araç ve diğer tüm donanımlar yalnızca iş amaçlı kullanılmalıdır.
+
+Şirket cihazlarına lisanssız, yasa dışı veya Şirket BT departmanı tarafından onaylanmamış yazılımlar yüklenemez.
+
+Kurumsal e-posta hesapları kişisel yazışmalar, abonelikler veya yasa dışı faaliyetler için kullanılamaz. Şirket, güvenlik ve uyum kontrolleri kapsamında iletişim ağlarını denetleme hakkını saklı tutar.
+
+Şifre ve Hesap Güvenliği
+
+Çalışanlar, sistemlere erişim için kullandıkları şifreleri karmaşık yapıda (büyük/küçük harf, rakam, sembol) oluşturmalı ve en az 90 günde bir güncellemelidir.
+
+Şifreler hiçbir koşulda çalışma arkadaşları, yöneticiler veya BT destek personeli dahi olsa üçüncü şahıslarla paylaşılamaz.
+
+Çalışma masasından ayrılırken bilgisayar ekranlarının kilitlenmesi (Temiz Masa / Temiz Ekran Politikası) zorunludur.
+
+4. İletişim ve Sosyal Medya Kullanımı
+Dış İletişim
+
+Şirketi temsilen basına, medya kuruluşlarına veya kamuoyuna yapılacak her türlü açıklama, yalnızca Kurumsal İletişim Departmanı ve Şirket Sözcüsü tarafından yapılabilir.
+
+Çalışanlar, kişisel görüşlerini belirtirken Şirket kimliklerini ön plana çıkarmamalı ve Şirket adına bağlayıcı ifadeler kullanmamalıdır.
+
+Sosyal Medya Kullanımı
+
+Çalışanlar, kendi kişisel sosyal medya hesaplarında Şirketin itibarını zedeleyecek, Gizli Bilgileri ifşa edecek veya iş ortaklarını hedef alacak paylaşımlar yapamazlar.
+
+İş ortamında çekilen fotoğrafların veya videoların dışarıya sızdırılması, arka planda yer alabilecek stratejik bilgilerin (beyaz tahta yazıları, ekran görüntüleri vb.) ifşasını engellemek adına sıkı denetime tabidir.
+
+5. İş Sağlığı ve Güvenliği
+Güvenli Çalışma Ortamı
+
+Şirket, tüm çalışanları için sağlıklı ve güvenli bir çalışma ortamı sağlamayı taahhüt eder.
+
+Çalışanlar, iş sağlığı ve güvenliği kurallarına uymak, koruyucu donanımları eksiksiz kullanmak ve olası tehlikeleri derhal yöneticilerine bildirmekle yükümlüdür.
+
+Acil Durum Prosedürleri
+
+Yangın, deprem veya diğer acil durumlarda, Şirket tarafından belirlenen acil durum eylem planlarına harfiyen uyulmalıdır.
+
+Acil çıkış kapıları, yangın merdivenleri ve ilk yardım dolaplarının önü her zaman açık ve erişilebilir tutulmalıdır.
+
+6. Disiplin Süreci ve Yaptırımlar
+İhlal Bildirimi
+
+Bu politikada belirtilen kuralların ihlal edildiğine şahit olan veya şüphe duyan her çalışan, durumu derhal Etik Kurul'a veya İnsan Kaynakları departmanına bildirmelidir.
+
+Şirket, iyi niyetli bildirimde bulunan çalışanları (whistleblower) korur ve bu kişilere yönelik herhangi bir misilleme yapılmasına kesinlikle müsaade etmez.
+
+Yaptırım Süreci
+
+Politika ihlallerinin tespiti durumunda, olayın ciddiyetine ve niteliğine göre sözlü uyarı, yazılı ihtar, maddi kesinti veya iş akdinin haklı nedenle tazminatsız feshi gibi disiplin cezaları uygulanabilir.
+
+Suç teşkil eden fiiller (zimmete para geçirme, hırsızlık, yasa dışı veri sızdırma vb.) derhal adli makamlara intikal ettirilir.
+
+7. Yürürlük ve Güncellemeler
+Bu politika belgesi, Yönetim Kurulu'nun onayı ile yayınlandığı tarihte yürürlüğe girer. Şirket, yasal mevzuatlardaki değişiklikler veya operasyonel ihtiyaçlar doğrultusunda bu politikayı önceden haber vermeksizin güncelleme hakkını saklı tutar. Tüm güncellemeler, şirket içi iletişim kanalları (intranet, e-posta) aracılığıyla duyurulur. Tüm çalışanlar, güncel politikaları okumak, anlamak ve uygulamakla sorumludur.
